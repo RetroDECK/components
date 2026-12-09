@@ -56,9 +56,8 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://flathub.org/en/apps/org.azahar_emu.Azahar
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-# Version: 2126.1.1
-  export AZAHAR_DESIRED_VERSION="6739873b8d51ad294e1d8ac08f772d3e52ad5e7cd49b6d7404d5e01ec8227414"
-
+# Version: 2127.1
+  export AZAHAR_DESIRED_VERSION="9bcc62a653d25b3959776eef4521f4d704b6589396e09e98ee015c3e6211412d"
 
 # COOKER (Override)
 # export AZAHAR_DESIRED_VERSION="latest"
@@ -83,8 +82,8 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://flathub.org/en/apps/org.DolphinEmu.dolphin-emu
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-# Version: 2609
-  export DOLPHIN_DESIRED_VERSION="594afeb78ede945c8fe0e774649443cf12b0706188ce03bb3cd49e3004659e5b"
+# Version: 2609b
+  export DOLPHIN_DESIRED_VERSION="d9d4e0994cd845e911622f1d5de8ecfda4658cfb9e3d49b166b1a74c169142a7"
 
 # COOKER (Override)
 # export DOLPHIN_DESIRED_VERSION="latest"
@@ -148,8 +147,8 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://flathub.org/en/apps/rs.ruffle.Ruffle
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-# Version: 0.6.0
- export RUFFLE_DESIRED_VERSION="8ba62e830fc7cbf6fbbaf7388dc202d2933b0d9126c99c7296c0bc6f93de6f2a"
+# Version: 0.8.0
+ export RUFFLE_DESIRED_VERSION="8699385915a1755c17ca2f30417c60ae9c3169e0fef931ac76c0fbabba15df51"
 
 # COOKER (Override)
 # export RUFFLE_DESIRED_VERSION="latest"
@@ -161,8 +160,8 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://flathub.org/en/apps/com.steamgriddb.steam-rom-manager
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-# Version: 2.5.44
-  export STEAM_ROM_MANAGER_DESIRED_VERSION="c1eebb375d6ca39f4d417c4cb862a62099eb43a6fb2e3392977739770abee96f"
+# Version: 2.6.3
+  export STEAM_ROM_MANAGER_DESIRED_VERSION="94544c313aa40e6778bb2b464f817928a7faba738df93dbcf2a60b017ea27498"
 
 # COOKER (Override)
 # export STEAM_ROM_MANAGER_DESIRED_VERSION="latest"
@@ -196,7 +195,7 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://github.com/RPCS3/rpcs3-binaries-linux/
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-# Version: 0.0.42-20127
+# Version: 0.0.44-20698
   export RPCS3_DESIRED_VERSION="latest"
 
 # COOKER (Override)
@@ -317,7 +316,7 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://github.com/RetroDECK/XRoar/releases | https://www.6809.org.uk/xroar/
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-# Version: 1.12.1
+# Version: 1.13.1
   export XROAR_DESIRED_VERSION="latest"
 
 # COOKER (Override)
@@ -344,7 +343,7 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://github.com/Vita3K/Vita3K-builds/releases
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-  export VITA3K_DESIRED_VERSION="4103"
+  export VITA3K_DESIRED_VERSION="4550"
 
 # COOKER (Override)
 # export VITA3K_DESIRED_VERSION="latest"
