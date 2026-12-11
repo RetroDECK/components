@@ -134,8 +134,8 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://flathub.org/en/apps/org.ppsspp.PPSSPP
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-# Version: 1.20.4
-  export PPSSPP_DESIRED_VERSION="193bbe95656ed696c8e5a5e42831ee8017d53514e9e0e0acaa3e1235e22089d3"
+# Version: 2.0
+  export PPSSPP_DESIRED_VERSION="80664d2d4da68bd057504dfbfd897a2bdbeeb877027a71628ffb773bba133f1f"
 
 # COOKER (Override)
 # PPSSPP_DESIRED_VERSION="latest"
