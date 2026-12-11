@@ -60,7 +60,7 @@
       ],
       "libs": [
         {
-          "library": "libGLEW.so.2.2",
+          "library": "libGLEW.so.2.3",
           "source": "lib",
           "dest": "shared-libs"
         },
