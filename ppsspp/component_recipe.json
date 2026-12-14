@@ -74,6 +74,12 @@
           "runtime_name": "org.freedesktop.Platform",
           "runtime_version": "24.08",
           "dest": "shared-libs"
+        },
+        {
+          "library": "libm.so.6",
+          "runtime_name": "org.freedesktop.Platform",
+          "runtime_version": "26.08",
+          "dest": "shared-libs"
         }
       ]
     },
