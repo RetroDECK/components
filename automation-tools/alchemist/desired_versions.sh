@@ -56,8 +56,8 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://flathub.org/en/apps/org.azahar_emu.Azahar
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-# Version: 2127.1
-  export AZAHAR_DESIRED_VERSION="9bcc62a653d25b3959776eef4521f4d704b6589396e09e98ee015c3e6211412d"
+# Version: 2127.1.1
+  export AZAHAR_DESIRED_VERSION="9bd64c92277802ca0efc229ca7bf0b8a3e78f65724ed41ffb6ecf30c0c4e25be"
 
 # COOKER (Override)
 # export AZAHAR_DESIRED_VERSION="latest"
@@ -134,8 +134,8 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://flathub.org/en/apps/org.ppsspp.PPSSPP
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-# Version: 2.0
-  export PPSSPP_DESIRED_VERSION="80664d2d4da68bd057504dfbfd897a2bdbeeb877027a71628ffb773bba133f1f"
+# Version: 2.0.1
+  export PPSSPP_DESIRED_VERSION="ec14e014a5eb8a742a0f401c45f0dcfbb09e46b9dc08cfb4639d17e3981e6f7e"
 
 # COOKER (Override)
 # PPSSPP_DESIRED_VERSION="latest"
@@ -195,7 +195,7 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://github.com/RPCS3/rpcs3-binaries-linux/
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-# Version: 0.0.44-20698
+# Version: 0.0.44-20775
   export RPCS3_DESIRED_VERSION="latest"
 
 # COOKER (Override)
@@ -343,7 +343,7 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://github.com/Vita3K/Vita3K-builds/releases
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-  export VITA3K_DESIRED_VERSION="4550"
+  export VITA3K_DESIRED_VERSION="4691"
 
 # COOKER (Override)
 # export VITA3K_DESIRED_VERSION="latest"
