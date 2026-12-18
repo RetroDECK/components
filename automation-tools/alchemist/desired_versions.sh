@@ -343,7 +343,7 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://github.com/Vita3K/Vita3K-builds/releases
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-  export VITA3K_DESIRED_VERSION="4691"
+  export VITA3K_DESIRED_VERSION="latest"
 
 # COOKER (Override)
 # export VITA3K_DESIRED_VERSION="latest"
