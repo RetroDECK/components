@@ -149,6 +149,11 @@ if [[ $(check_version_is_older_than "$version_being_updated" "0.10.10b") == "tru
   add_setting "$retroarch_config_core_options" "melonds_render_mode" "opengl" "retroarch"
 fi
 
+if [[ $(check_version_is_older_than "$version_being_updated" "0.11.0b") == "true" ]]; then
+  log i "0.11.0b Upgrade - RetroArch: 2-XL (Twixel) support, creating the $roms_path/2-xl folder"
+  create_dir "$roms_path/2-xl"
+fi
+
 #######################################
 # These actions happen at every update
 #######################################
