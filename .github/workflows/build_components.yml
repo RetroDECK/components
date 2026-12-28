@@ -276,7 +276,7 @@ jobs:
       # Install Dependencies
       - name: Install dependencies
         if: steps.reuse-check.outputs.reuse != 'true'
-        run: bash ./automation_tools/install_dependencies.sh
+        run: bash ./automation-tools/install_dependencies.sh
 
       # Run Build
       - name: 'Alchemist: Run Build Artifacts'
