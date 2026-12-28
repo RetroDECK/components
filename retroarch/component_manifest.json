@@ -1297,6 +1297,12 @@
         "system": "gg",
         "system_friendly_name": "Sega GameGear"
       },
+      "twixel_libretro": {
+        "name": "Twixel",
+        "description": "2-XL Libretro Core",
+        "system": "2-xl",
+        "system_friendly_name": "2-XL"
+      },
       "genesis_plus_gx_wide_libretro": {
         "name": "Genesis Plus GX Wide",
         "description": "SEGA MS/GG/MD/CD Libretro Core for Wide Screen",
