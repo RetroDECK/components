@@ -22,7 +22,10 @@ if [[ "$component" == "--all" || "$component" == "-a" ]]; then
 fi
 
 log() {
-  $verbose && echo "[detect_changes] $*"
+  # Must not return non-zero when not verbose, or "set -e" kills the script at the first log call
+  if [[ "$verbose" == "true" ]]; then
+    echo "[detect_changes] $*"
+  fi
 }
 
 print_summary() {
