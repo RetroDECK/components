@@ -82,8 +82,8 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://flathub.org/en/apps/org.DolphinEmu.dolphin-emu
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-# Version: 2609b
-  export DOLPHIN_DESIRED_VERSION="d9d4e0994cd845e911622f1d5de8ecfda4658cfb9e3d49b166b1a74c169142a7"
+# Version: 2612
+  export DOLPHIN_DESIRED_VERSION="8043dcd4b30e623e9adf88cb6f9ae2015696837d94e1cf93c253b749743b8142"
 
 # COOKER (Override)
 # export DOLPHIN_DESIRED_VERSION="latest"
@@ -134,8 +134,8 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://flathub.org/en/apps/org.ppsspp.PPSSPP
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-# Version: 2.0.1
-  export PPSSPP_DESIRED_VERSION="ec14e014a5eb8a742a0f401c45f0dcfbb09e46b9dc08cfb4639d17e3981e6f7e"
+# Version: 2.0.2
+  export PPSSPP_DESIRED_VERSION="68554e2a3ed5d3024cff7a44366787027af6c550d27cccf814a42ebb9e1cc96c"
 
 # COOKER (Override)
 # PPSSPP_DESIRED_VERSION="latest"
@@ -195,7 +195,7 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 # Link: https://github.com/RPCS3/rpcs3-binaries-linux/
 # ------------------------------------------------------------------------------
 # MAIN (Stable)
-# Version: 0.0.44-20775
+# Version: 0.0.44-20821
   export RPCS3_DESIRED_VERSION="latest"
 
 # COOKER (Override)
@@ -247,6 +247,19 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 
 # COOKER (Override)
 # export SOLARUS_DESIRED_VERSION="latest"
+
+
+# ------------------------------------------------------------------------------
+# Vita3K - PlayStation Vita Emulator
+# Source: AppImage 
+# Link: https://github.com/Vita3K/Vita3K-builds/releases
+# ------------------------------------------------------------------------------
+# Version: 4860
+# MAIN (Stable)
+  export VITA3K_DESIRED_VERSION="latest"
+
+# COOKER (Override)
+# export VITA3K_DESIRED_VERSION="latest"
 
 
 
@@ -334,19 +347,6 @@ export DESIRED_QT5_RUNTIME_VERSION="5.15-25.08"
 
 # COOKER (Override)
 # export PRIMEHACK_DESIRED_VERSION="master-230724.27"
-
-
-
-# ------------------------------------------------------------------------------
-# Vita3K - PlayStation Vita Emulator
-# Source: AppImage (RetroDECK-mirrored)
-# Link: https://github.com/Vita3K/Vita3K-builds/releases
-# ------------------------------------------------------------------------------
-# MAIN (Stable)
-  export VITA3K_DESIRED_VERSION="latest"
-
-# COOKER (Override)
-# export VITA3K_DESIRED_VERSION="latest"
 
 
 # ------------------------------------------------------------------
